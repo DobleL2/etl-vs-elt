@@ -1,0 +1,5 @@
+fecha,tienda_id,factura_id,producto_id,cantidad,precio_unitario,total,moneda,region,canal,metodo_pago,cliente_id
+10/05/2026,tienda_006,T6-6001,PROD-006,3,5450,16350,COP,Caribe,tienda,tarjeta,C-601
+10/05/2026,tienda_006,T6-6002,PROD-001,1,16100,16100,COP,Caribe,tienda,efectivo,C-602
+10/05/2026,tienda_006,T6-6003,PROD-003,2,4250,8500,COP,Caribe,tienda,efectivo,C-603
+10/05/2026,tienda_006,T6-6004,PROD-008,1,5100,5100,COP,Caribe,web,tarjeta,C-604

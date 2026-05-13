@@ -1,0 +1,30 @@
+sandbox
+.env
+
+# Python caches and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging and test artifacts
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Local database artifacts
+sqlite/*.db
+*.sqlite
+*.sqlite3
+
+# Logs and OS files
+*.log
+.DS_Store

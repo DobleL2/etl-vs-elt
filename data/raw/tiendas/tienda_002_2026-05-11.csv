@@ -1,0 +1,5 @@
+fecha_venta,tienda_id,ticket_id,producto_id,cantidad,precio_unitario,total_reportado,moneda,region,canal,metodo_pago,cliente_id
+2026-05-11,tienda_002,T2-2005,PROD-002,3,3900.00,11700.00,COP,Caribe,tienda,tarjeta,C-205
+2026-05-11,tienda_002,T2-2006,PROD-005,1,9700.00,9700.00,COP,Caribe,tienda,efectivo,C-206
+2026-05-11,tienda_002,T2-2006,PROD-005,1,9700.00,9700.00,COP,Caribe,tienda,efectivo,C-206
+2026-05-11,tienda_002,T2-2007,PROD-007,2,-4200.00,-8400.00,COP,Caribe,tienda,tarjeta,C-207

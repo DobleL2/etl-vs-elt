@@ -1,0 +1,8 @@
+flowchart LR
+    A[Reportes CSV por tienda\n data/raw/tiendas/*.csv] --> B[Python ETL\n etl/load_raw_to_sqlite.py o load_raw_to_bq.py]
+    B --> C[Normalizacion de columnas\n aliases desde config/store_mapping.yaml]
+    C --> D[Validaciones de calidad\n fechas, nulos, negativos, moneda]
+    D --> E[Deduplicacion por llave de negocio\n tienda_id+ticket_id+producto_id+fecha_venta]
+    E --> F[Carga de dataset limpio\n BigQuery o SQLite]
+    F --> G[Tabla analitica final\n marts_ventas_final / marts.ventas_final]
+    G --> H[KPI diario\n marts_kpi_ventas_diarias / marts.kpi_ventas_diarias]

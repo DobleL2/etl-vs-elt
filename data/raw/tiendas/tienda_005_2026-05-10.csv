@@ -1,0 +1,5 @@
+fecha_venta,tienda_id,ticket_id,producto_id,cantidad,precio_unitario,total_reportado,moneda,region,canal,metodo_pago,cliente_id
+2026-05-10,tienda_005,T5-5001,PROD-008,2,5050.00,10100.00,COP,Andina,tienda,efectivo,C-501
+2026-05-10,tienda_005,T5-5002,PROD-002,1,3950.00,3950.00,COP,Andina,tienda,tarjeta,C-502
+2026-05-10,tienda_005,T5-5003,PROD-003,2,4400.00,8800.00,COP,Andina,tienda,tarjeta,C-503
+2026-05-10,tienda_005,T5-5004,PROD-001,1,0.00,0.00,COP,Andina,tienda,efectivo,C-504

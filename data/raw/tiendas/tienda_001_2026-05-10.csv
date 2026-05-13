@@ -1,0 +1,6 @@
+fecha;store_id;invoice_id;sku;qty;unit_price;total;currency;region;channel;payment_method;customer_id
+10/05/2026;tienda_001;T1-1001;PROD-001;2;15500,50;31001,00;COP;Andina;tienda;tarjeta;C-101
+10/05/2026;tienda_001;T1-1002;PROD-003;1;4200,00;4200,00;COP;Andina;tienda;efectivo;C-102
+10/05/2026;tienda_001;T1-1002;PROD-003;1;4200,00;4200,00;COP;Andina;tienda;efectivo;C-102
+31/02/2026;tienda_001;T1-1003;PROD-004;3;3500,00;10500,00;COP;Andina;tienda;efectivo;C-103
+10/05/2026;tienda_001;T1-1004;PROD-005;-1;9800,00;-9800,00;COP;Andina;tienda;tarjeta;C-104

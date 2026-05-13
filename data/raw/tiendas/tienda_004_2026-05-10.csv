@@ -1,0 +1,4 @@
+fecha_venta;tienda_id;ticket_id;producto_id;cantidad;precio_unitario;total_reportado;moneda;region;canal;metodo_pago;cliente_id
+2026-05-10;tienda_004;T4-4001;PROD-005;2;9900,00;19800,00;COP;Andina;tienda;efectivo;C-401
+2026-05-10;tienda_004;T4-4002;PROD-001;1;15700,00;15700,00;COP;Andina;tienda;tarjeta;C-402
+2026-05-10;tienda_004;T4-4003;PROD-004;3;3600,00;10800,00;COP;Andina;tienda;efectivo;C-403

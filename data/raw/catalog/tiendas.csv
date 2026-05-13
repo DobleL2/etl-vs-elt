@@ -1,0 +1,7 @@
+tienda_id,nombre_tienda,region,ciudad,canal_default
+tienda_001,Tienda Centro,Andina,Bogota,tienda
+tienda_002,Tienda Norte,Caribe,Barranquilla,tienda
+tienda_003,Tienda Occidente,Pacifico,Cali,tienda
+tienda_004,Tienda Oriente,Andina,Bucaramanga,tienda
+tienda_005,Tienda Eje,Andina,Pereira,tienda
+tienda_006,Tienda Costa,Caribe,Cartagena,tienda

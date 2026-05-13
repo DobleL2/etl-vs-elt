@@ -1,0 +1,61 @@
+version: 1
+
+default:
+  delimiter: ","
+  encoding: "utf-8"
+  date_formats:
+    - "%Y-%m-%d"
+    - "%d/%m/%Y"
+  decimal_separator: "."
+  currency_default: "COP"
+
+canonical_columns:
+  fecha_venta: ["fecha_venta", "fecha", "sale_date"]
+  tienda_id: ["tienda_id", "store_id", "sucursal_id"]
+  ticket_id: ["ticket_id", "invoice_id", "transaccion_id", "factura_id"]
+  producto_id: ["producto_id", "sku", "item_id"]
+  cantidad: ["cantidad", "qty", "unidades"]
+  precio_unitario: ["precio_unitario", "unit_price", "precio"]
+  total_reportado: ["total_reportado", "total", "importe_total"]
+  moneda: ["moneda", "currency"]
+  region: ["region", "zona"]
+  canal: ["canal", "channel"]
+  metodo_pago: ["metodo_pago", "payment_method", "forma_pago"]
+  cliente_id: ["cliente_id", "customer_id"]
+
+stores:
+  tienda_001:
+    file_pattern: "tienda_001_*.csv"
+    delimiter: ";"
+    encoding: "utf-8"
+    decimal_separator: ","
+
+  tienda_002:
+    file_pattern: "tienda_002_*.csv"
+    delimiter: ","
+    encoding: "utf-8"
+    decimal_separator: "."
+
+  tienda_003:
+    file_pattern: "tienda_003_*.csv"
+    delimiter: ","
+    encoding: "utf-8"
+    decimal_separator: "."
+
+  tienda_004:
+    file_pattern: "tienda_004_*.csv"
+    delimiter: ";"
+    encoding: "utf-8"
+    decimal_separator: ","
+
+  tienda_005:
+    file_pattern: "tienda_005_*.csv"
+    delimiter: ","
+    encoding: "utf-8"
+    decimal_separator: "."
+
+  tienda_006:
+    file_pattern: "tienda_006_*.csv"
+    delimiter: ","
+    encoding: "utf-8"
+    decimal_separator: "."

@@ -1,0 +1,5 @@
+sale_date,sucursal_id,transaccion_id,item_id,unidades,precio,importe_total,currency,zona,channel,forma_pago,customer_id
+11/05/2026,tienda_003,T3-3005,PROD-004,5,3500,17500,COP,Pacifico,tienda,tarjeta,C-305
+11/05/2026,tienda_003,T3-3006,PROD-002,2,3850,7700,COP,Pacifico,tienda,efectivo,C-306
+11/05/2026,tienda_003,T3-3007,PROD-008,1,4950,4950,COP,Pacifico,tienda,efectivo,
+11/05/2026,tienda_003,T3-3008,PROD-003,0,4300,0,COP,Pacifico,tienda,tarjeta,C-308

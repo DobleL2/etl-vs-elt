@@ -1,0 +1,8 @@
+flowchart LR
+    A[Reportes CSV por tienda\n data/raw/tiendas/*.csv] --> B[Carga RAW sin transformar\n raw_ventas_reportes / raw.ventas_reportes]
+    B --> C[Transformacion en destino\n SQL ELT]
+    C --> D[Staging normalizado\n staging_ventas_normalizadas / staging.ventas_normalizadas]
+    D --> E[Reglas de calidad y flags\n is_valid_* + consistencia de total]
+    E --> F[Deduplicacion en marts\n ROW_NUMBER por llave de negocio]
+    F --> G[Tabla final\n marts_ventas_final / marts.ventas_final]
+    G --> H[KPI diario\n marts_kpi_ventas_diarias / marts.kpi_ventas_diarias]
